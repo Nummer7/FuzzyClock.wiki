@@ -1,3 +1,5 @@
+Eine ungewoehnliche Uhr 
+
 Vor einiger Zeit sah ich ein Bild das von 9gag.com zu stammen scheint (wahrscheinlich aber woanders herkam, weil es Orginelles definitiv nicht bei 9gag gibt,...)
 
 
